@@ -34,7 +34,7 @@
     <linkfile src="root.bp" dest="Android.bp" />
     <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
   </project>
-  <project path="device/qcom/common" name="aospa-slab/android_device_qcom_common" remote="fog" revision="calcite">
+  <project path="device/qcom/common" name="aospa-slab/android_device_qcom_common" remote="fog" revision="pipa-port">
     <linkfile dest="vendor/qcom/build/tasks/generate_extra_images.mk" src="generate_extra_images.mk" />
   </project>
   <project path="device/qcom/sepolicy" name="aospa-slab/device_qcom_sepolicy" remote="fog" revision="calcite" />
