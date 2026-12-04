@@ -29,7 +29,7 @@
     <linkfile src="target" dest="build/target" />
     <linkfile src="tools" dest="build/tools" />
   </project>
-  <project path="build/release" name="aospa-slab/android_build_release" remote="fog" revision="calcite" />
+  <project path="build/release" name="aospa-slab/android_build_release" remote="fog" revision="celerity" />
   <project path="build/soong" name="aospa-slab/build_soong" remote="fog" revision="calcite">
     <linkfile src="root.bp" dest="Android.bp" />
     <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
