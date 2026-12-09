@@ -4,7 +4,7 @@
   <remote name="fog"
                 fetch="https://github.com" clone-depth="1" />
 
-  <remove-project name="AOSPA/android_device_qcom_sepolicy_vndr" />
+  <remove-project name="Project-PenguinOS/device_qcom_sepolicy_vndr" />
   <remove-project name="AOSPA/android_hardware_qcom_thermal" />
   <remove-project name="AOSPA/android_kernel_configs" />
   <remove-project name="AOSPA/android_vendor_qcom-opensource_usb" />
@@ -60,6 +60,6 @@
   <project path="vendor/google/pixel"
            name="aospa-slab/android_vendor_google_pixel"
            remote="fog"
-           revision="calcite"
-           clone-depth="1" />
+           revision="calcite"  />
+  
 </manifest>
