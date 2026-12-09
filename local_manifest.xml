@@ -7,7 +7,7 @@
   <remove-project name="Project-PenguinOS/device_qcom_sepolicy_vndr" />
   <remove-project name="Project-PenguinOS/android_hardware_qcom_thermal" />
   <remove-project name="AOSPA/android_kernel_configs" />
-  <remove-project name="AOSPA/android_vendor_qcom-opensource_usb" />
+  <remove-project name="Project-PenguinOS/android_vendor_qcom-opensource_usb" />
   <remove-project name="Project-PenguinOS/android_build_release" />
   <remove-project name="Project-PenguinOS/android_frameworks_native" />
   <remove-project name="Project-PenguinOS/android_vendor_aospa" />
