@@ -34,7 +34,7 @@
   <project path="device/qcom/sepolicy_vndr" name="aospa-slab/android_device_qcom_sepolicy_vndr" remote="fog" revision="calcite-bengal" />
   <project path="kernel/configs" name="aospa-pipa/android_kernel_configs" remote="fog" revision="calcite" />
   <!--<project path="system/bpf" name="pa-sanji/android_system_bpf" remote="github" revision="celerity" />-->
-  <project path="hardware/interfaces" name="aospa-slab/android_hardware_interfaces" remote="fog" revision="calcite" />
+  <project path="hardware/interfaces" name="aospa-pipa/android_hardware_interfaces" remote="fog" revision="calcite" />
   <remove-project name="AOSPA/android_system_memory_libion" />
   <project path="system/memory/libion" name="aospa-pipa/android_system_memory_libion" remote="fog" revision="calcite" />
   <!--<project path="vendor/qcom/opensource/interfaces" name="aospa-slab/android_vendor_qcom_opensource_interfaces" remote="fog" revision="celerity" />-->
