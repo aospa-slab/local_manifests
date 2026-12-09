@@ -61,5 +61,5 @@
            name="aospa-slab/android_vendor_google_pixel"
            remote="fog"
            revision="calcite"
-           clone-depth="1" /
+           clone-depth="1" />
 </manifest>
