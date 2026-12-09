@@ -50,7 +50,7 @@
   <project path="frameworks/base" name="aospa-slab/frameworks_basepengu" remote="fog" revision="calcite" />
   <project path="frameworks/native" name="aospa-slab/android_frameworks_nativepengu" remote="fog" revision="calcite" />
   <project path="hardware/samsung-ext/interfaces" name="aospa-slab/hardware_samsung-extra_interfaces" remote="fog" revision="calcite" />
-  <remove-project name="AOSPA/android_packages_modules_Connectivity" />
+  <remove-project name="Project-PenguinOS/packages_modules_Connectivity" />
   <project path="packages/modules/Connectivity" name="aospa-slab/packages_modules_Connectivity" remote="fog" revision="calcite" />
   <project path="system/libhwbinder" name="aospa-slab/android_system_libhwbinder" remote="fog" revision="calcite" />
   <project path="vendor/aospa" name="aospa-slab/android_vendor_aospapengu" remote="fog" revision="calcite">
