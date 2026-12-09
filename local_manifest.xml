@@ -56,7 +56,7 @@
   </project>
   <project path="vendor/qcom/opensource/power" name="aospa-slab/vendor_qcom_opensource_power" remote="fog" revision="calcite" />
   <project path="vendor/qcom/opensource/usb" name="aospa-slab/android_vendor_qcom-opensource_usb" remote="fog" revision="calcite" />
-  <remove-project name="android_vendor_google_pixel" />
+  <remove-project name="Project-PenguinOS/android_vendor_google_pixel" />
   <project path="vendor/google/pixel"
            name="aospa-slab/android_vendor_google_pixel"
            remote="fog"
