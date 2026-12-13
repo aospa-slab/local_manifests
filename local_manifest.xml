@@ -44,7 +44,7 @@
   <remove-project name="AOSPA/android_system_memory_libion" />
   <project path="system/memory/libion" name="aospa-pipa/android_system_memory_libion" remote="fog" revision="calcite" />
   <!--<project path="vendor/qcom/opensource/interfaces" name="aospa-slab/android_vendor_qcom_opensource_interfaces" remote="fog" revision="celerity" />-->
-  <project path="frameworks/av" name="aospa-slab/frameworks_av" remote="fog" revision="calcite" />
+  <project path="frameworks/av" name="pa-sanji/frameworks_av" remote="fog" revision="calcite" />
   <project path="frameworks/base" name="aospa-slab/frameworks_basepengu" remote="fog" revision="calcite" />
   <project path="frameworks/native" name="aospa-slab/android_frameworks_nativepengu" remote="fog" revision="calcite" />
   <project path="hardware/samsung-ext/interfaces" name="aospa-slab/hardware_samsung-extra_interfaces" remote="fog" revision="calcite" />
