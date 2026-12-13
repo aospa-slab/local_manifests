@@ -29,7 +29,7 @@
     <linkfile src="tools" dest="build/tools" />
   </project>
   <project path="build/release" name="aospa-slab/android_build_release" remote="fog" revision="celerity" />
-    <project path="device/qcom/common" name="aospa-slab/android_device_qcom_common" remote="fog" revision="pipa-port">
+  <project path="device/qcom/common" name="aospa-slab/android_device_qcom_common" remote="fog" revision="pipa-port">
     <linkfile dest="vendor/qcom/build/tasks/generate_extra_images.mk" src="generate_extra_images.mk" />
   </project>
   <project path="build/soong" name="aospa-slab/build_soong" remote="fog" revision="calcite">
