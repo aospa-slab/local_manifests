@@ -3,7 +3,11 @@
 
   <remote name="fog"
                 fetch="https://github.com" clone-depth="1" />
-
+  
+  <remote  name="shadedark"
+           fetch="https://github.com/penguinos-shadedark"
+           revision="celerity" clone-depth="1" />
+  
   <remove-project name="Project-PenguinOS/device_qcom_sepolicy_vndr" />
   <remove-project name="AOSPA/android_kernel_configs" />
   <remove-project name="AOSPA/android_system_bpf" />
