@@ -40,7 +40,7 @@
   <project path="device/qcom/sepolicy" name="aospa-slab/device_qcom_sepolicy" remote="fog" revision="calcite" />
   <project path="device/qcom/sepolicy_vndr" name="aospa-slab/android_device_qcom_sepolicy_vndr" remote="fog" revision="calcite-bengal" />
   <project path="kernel/configs" name="aospa-slab/android_kernel_configs" remote="fog" revision="calcite" />
-  <project path="system/bpf" name="aospa-slab/android_system_bpf" remote="github" revision="calcite" />
+  <project path="system/bpf" name="aospa-slab/android_system_bpf" remote="fog" revision="calcite" />
   <project path="hardware/interfaces" name="aospa-slab/android_hardware_interfaces" remote="fog" revision="calcite" />
   <remove-project name="AOSPA/android_system_memory_libion" />
   <project path="system/memory/libion" name="aospa-slab/android_system_memory_libion" remote="fog" revision="calcite" />
@@ -63,4 +63,46 @@
            revision="calcite"  />
   <remove-project name="PenguinOS/android_vendor_gms" />
         <project path="vendor/gms" name="SourceLab081/android_vendor_gms" remote="fog" revision="celerity" />
+
+  <remove-project name="Project-PenguinOS/packages_apps_Settings" />
+  <project path="packages/apps/Settings" name="aospa-slab/packages_apps_Settings" remote="fog" revision="celerity" />
+
+  <remove-project name="Project-PenguinOS/packages_apps_Launcher3" />
+  <project path="packages/apps/Launcher3" name="aospa-slab/packages_apps_Launcher3" remote="fog" revision="celerity" />
+
+  <!-- NTFS -->
+  <project path="external/ntfs-3g" name="LineageOS/android_external_ntfs-3g" remote="fog" revision="lineage-24.0" />
+
+  <!-- Google Clocks -->
+  <project path="vendor/pixel/clocks" name="aospa-shadedark/proprietary_vendor_pixel_clocks" remote="fog" revision="seventeen" />
+
+  <!-- Canvas -->
+  <project path="packages/apps/Canvas" name="LineageOS/android_packages_apps_Canvas" remote="fog" revision="lineage-24.0" />
+
+  <!-- Messaging -->
+  <remove-project name="LineageOS/android_packages_apps_Messaging" />
+  <project path="packages/apps/Messaging" name="crdroidandroid/android_packages_apps_Messaging" remote="fog" revision="17.0" />
+
+  <!-- Keyboard -->
+  <remove-project name="LineageOS/android_packages_inputmethods_LatinIME" />
+  <project path="packages/inputmethods/LatinIME" name="crdroidandroid/android_packages_inputmethods_LatinIME" remote="fog" revision="17.0" />
+
+  <remove-project name="Project-PenguinOS/penguin_packages_apps_Dialer" />
+  <project path="packages/apps/Dialer" name="penguin_packages_apps_Dialer" remote="shadedark" revision="celerity" />
+
+  <remove-project name="platform/packages/apps/DeskClock" />
+  <project path="packages/apps/DeskClock" name="LineageOS/android_packages_apps_DeskClock" remote="fog" revision="lineage-24.0" />
+
+  <remove-project name="platform/packages/apps/Calendar" />
+  <project path="packages/apps/Etar" name="LineageOS/android_packages_apps_Etar" remote="fog" revision="lineage-24.0" />
+
+  <project path="packages/apps/ExactCalculator" name="LineageOS/android_packages_apps_ExactCalculator" remote="fog" revision="lineage-24.0" />
+
+  <project path="packages/apps/Glimpse" name="crdroidandroid/android_packages_apps_Glimpse" remote="fog" revision="17.0" />
+
+  <project path="packages/apps/Jelly" name="LineageOS/android_packages_apps_Jelly" remote="fog" revision="lineage-24.0" />
+
+  <project path="packages/apps/Recorder" name="LineageOS/android_packages_apps_Recorder" remote="fog" revision="lineage-24.0" />
+
+  <project path="packages/apps/Twelve" name="LineageOS/android_packages_apps_Twelve" remote="fog" revision="lineage-24.0" />
 </manifest>
