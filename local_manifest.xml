@@ -48,7 +48,6 @@
   <project path="hardware/interfaces" name="aospa-slab/android_hardware_interfaces" remote="fog" revision="calcite" />
   <remove-project name="AOSPA/android_system_memory_libion" />
   <project path="system/memory/libion" name="aospa-slab/android_system_memory_libion" remote="fog" revision="calcite" />
-  <remove-project name="platform/vendor/qcom-opensource/interfaces" />
   <project path="frameworks/base" name="clo-for-giulia/penguin_frameworks_base" remote="fog" revision="celerity" />
   <project path="frameworks/native" name="clo-for-giulia/penguin_frameworks_native" remote="fog" revision="celerity" />
   <project path="frameworks/av" name="penguin-pipa/frameworks_av" remote="fog" revision="celerity" />
