@@ -68,7 +68,11 @@
            revision="calcite"  />
   <remove-project name="PenguinOS/android_vendor_gms" />
         <project path="vendor/gms" name="SourceLab081/android_vendor_gms" remote="fog" revision="celerity" />
-
+  <remove-project name="Project-PenguinOS/frameworks_opt_telephony" />
+  <project path="frameworks/opt/telephony" name="clo-for-giulia/aospa_frameworks_opt_telephony" remote="fog" revision="calcite" />
+  <remove-project name="Project-PenguinOS/penguin_packages_apps_PenguinSystemUI" />
+  <project path="packages/apps/PenguinSystemUI" name="penguinos-shadedark/penguin_packages_apps_PenguinSystemUI" remote="fog" revision="celerity" />  
+  
   <remove-project name="Project-PenguinOS/packages_apps_Settings" />
   <project path="packages/apps/Settings" name="penguinos-shadedark/packages_apps_Settings" remote="fog" revision="celerity" />
 
