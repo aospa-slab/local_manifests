@@ -50,7 +50,7 @@
   <remove-project name="platform/vendor/qcom-opensource/interfaces" />
   <project path="vendor/qcom/opensource/interfaces" name="aospa-slab/android_vendor_qcom_opensource_interfaces" remote="fog" revision="celerity" />
   <project path="frameworks/base" name="clo-for-giulia/penguin_frameworks_base" remote="fog" revision="celerity" />
-  <project path="frameworks/native" name="clo-for-giulia/Penguin_android_frameworks_native" remote="fog" revision="celerity" />
+  <project path="frameworks/native" name="clo-for-giulia/penguin_android_frameworks_native" remote="fog" revision="celerity" />
   <project path="hardware/samsung-ext/interfaces" name="aospa-slab/hardware_samsung-extra_interfaces" remote="fog" revision="calcite" />
   <project path="packages/modules/Connectivity" name="aospa-slab/packages_modules_Connectivity" remote="fog" revision="calcite" />
   <project path="system/libhwbinder" name="aospa-slab/android_system_libhwbinder" remote="fog" revision="calcite" />
