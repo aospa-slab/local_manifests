@@ -5,7 +5,7 @@
                 fetch="https://github.com" clone-depth="1" />
   
   <remote  name="shadedark"
-           fetch="https://github.com/clo-for-giulia"
+           fetch="https://github.com/penguinos-shadedark"
            revision="celerity" clone-depth="1" />
   
   <remove-project name="Project-PenguinOS/device_qcom_sepolicy_vndr" />
@@ -49,8 +49,8 @@
   <project path="system/memory/libion" name="aospa-slab/android_system_memory_libion" remote="fog" revision="calcite" />
   <remove-project name="platform/vendor/qcom-opensource/interfaces" />
   <project path="vendor/qcom/opensource/interfaces" name="aospa-slab/android_vendor_qcom_opensource_interfaces" remote="fog" revision="celerity" />
-  <project path="frameworks/base" name="clo-for-giulia/frameworks_base" remote="fog" revision="celerity" />
-  <project path="frameworks/native" name="clo-for-giulia/android_frameworks_native" remote="fog" revision="celerity" />
+  <project path="frameworks/base" name="clo-for-giulia/penguin_frameworks_base" remote="fog" revision="celerity" />
+  <project path="frameworks/native" name="clo-for-giulia/Penguin_android_frameworks_native" remote="fog" revision="celerity" />
   <project path="hardware/samsung-ext/interfaces" name="aospa-slab/hardware_samsung-extra_interfaces" remote="fog" revision="calcite" />
   <project path="packages/modules/Connectivity" name="aospa-slab/packages_modules_Connectivity" remote="fog" revision="calcite" />
   <project path="system/libhwbinder" name="aospa-slab/android_system_libhwbinder" remote="fog" revision="calcite" />
@@ -70,10 +70,10 @@
   <project path="frameworks/opt/telephony" name="clo-for-giulia/aospa_frameworks_opt_telephony" remote="fog" revision="calcite" />
   
   <remove-project name="Project-PenguinOS/packages_apps_Settings" />
-  <project path="packages/apps/Settings" name="clo-for-giulia/packages_apps_Settings" remote="fog" revision="celerity" />
+  <project path="packages/apps/Settings" name="clo-for-giulia/penguin_packages_apps_Settings" remote="fog" revision="celerity" />
 
   <remove-project name="Project-PenguinOS/packages_apps_Launcher3" />
-  <project path="packages/apps/Launcher3" name="clo-for-giulia/packages_apps_Launcher3" remote="fog" revision="celerity" />
+  <project path="packages/apps/Launcher3" name="clo-for-giulia/penguin_packages_apps_Launcher3" remote="fog" revision="celerity" />
 
   <!-- NTFS -->
   <project path="external/ntfs-3g" name="LineageOS/android_external_ntfs-3g" remote="fog" revision="lineage-24.0" />
