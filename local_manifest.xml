@@ -22,8 +22,6 @@
   <remove-project name="Project-PenguinOS/frameworks_base" />
   <remove-project name="Project-PenguinOS/hardware_interfaces" />
   <remove-project name="Project-PenguinOS/packages_modules_Connectivity" />
-  <remove-project name="platform/system/libhwbinder" />
-  <remove-project name="Project-PenguinOS/vendor_qcom_opensource_power" />
   <project path="build/make" name="aospa-slab/build_make" remote="fog" revision="calcite">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
@@ -51,13 +49,10 @@
   <project path="vendor/qcom/opensource/interfaces" name="aospa-slab/android_vendor_qcom_opensource_interfaces" remote="fog" revision="celerity" />
   <project path="frameworks/base" name="clo-for-giulia/penguin_frameworks_base" remote="fog" revision="celerity" />
   <project path="frameworks/native" name="clo-for-giulia/penguin_frameworks_native" remote="fog" revision="celerity" />
-  <project path="hardware/samsung-ext/interfaces" name="aospa-slab/hardware_samsung-extra_interfaces" remote="fog" revision="calcite" />
   <project path="packages/modules/Connectivity" name="aospa-slab/packages_modules_Connectivity" remote="fog" revision="calcite" />
-  <project path="system/libhwbinder" name="aospa-slab/android_system_libhwbinder" remote="fog" revision="calcite" />
   <project path="vendor/aospa" name="aospa-slab/android_vendor_aospa" remote="fog" revision="celerity">
     <linkfile src="build.sh" dest="rom-build.sh" />
   </project>
-  <project path="vendor/qcom/opensource/power" name="aospa-slab/vendor_qcom_opensource_power" remote="fog" revision="calcite" />
   <project path="vendor/qcom/opensource/usb" name="aospa-slab/android_vendor_qcom-opensource_usb" remote="fog" revision="calcite" />
   <remove-project name="Project-PenguinOS/android_vendor_google_pixel" />
   <project path="vendor/google/pixel"
@@ -68,6 +63,8 @@
         <project path="vendor/gms" name="SourceLab081/android_vendor_gms" remote="fog" revision="celerity" />
   <remove-project name="Project-PenguinOS/frameworks_opt_telephony" />
   <project path="frameworks/opt/telephony" name="clo-for-giulia/aospa_frameworks_opt_telephony" remote="fog" revision="calcite" />
+  <remove-project name="Project-PenguinOS/penguin_packages_apps_PenguinSystemUI" />
+  <project path="packages/apps/PenguinSystemUI" name="penguinos-shadedark/penguin_packages_apps_PenguinSystemUI" remote="fog" revision="celerity" /> 
   
   <remove-project name="Project-PenguinOS/packages_apps_Settings" />
   <project path="packages/apps/Settings" name="clo-for-giulia/penguin_packages_apps_Settings" remote="fog" revision="celerity" />
