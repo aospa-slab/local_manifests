@@ -49,9 +49,9 @@
   <remove-project name="AOSPA/android_system_memory_libion" />
   <project path="system/memory/libion" name="aospa-slab/android_system_memory_libion" remote="fog" revision="calcite" />
   <project path="vendor/qcom/opensource/interfaces" name="aospa-slab/android_vendor_qcom_opensource_interfaces" remote="fog" revision="celerity" />
-  <project path="frameworks/av" name="aospa-slab/frameworks_av" remote="fog" revision="calcite" />
-  <project path="frameworks/base" name="aospa-slab/frameworks_base" remote="fog" revision="celerity" />
-  <project path="frameworks/native" name="aospa-slab/android_frameworks_nativepengu" remote="fog" revision="calcite" />
+  <project path="frameworks/av" name="penguinos-shadedark/frameworks_av" remote="fog" revision="celerity" />
+  <project path="frameworks/base" name="penguinos-shadedark/frameworks_base" remote="fog" revision="celerity" />
+  <project path="frameworks/native" name="penguinos-shadedark/android_frameworks_native" remote="fog" revision="celerity" />
   <project path="hardware/samsung-ext/interfaces" name="aospa-slab/hardware_samsung-extra_interfaces" remote="fog" revision="calcite" />
   <project path="packages/modules/Connectivity" name="aospa-slab/packages_modules_Connectivity" remote="fog" revision="calcite" />
   <project path="system/libhwbinder" name="aospa-slab/android_system_libhwbinder" remote="fog" revision="calcite" />
@@ -69,10 +69,10 @@
         <project path="vendor/gms" name="SourceLab081/android_vendor_gms" remote="fog" revision="celerity" />
 
   <remove-project name="Project-PenguinOS/packages_apps_Settings" />
-  <project path="packages/apps/Settings" name="aospa-slab/packages_apps_Settings" remote="fog" revision="celerity" />
+  <project path="packages/apps/Settings" name="penguinos-shadedark/packages_apps_Settings" remote="fog" revision="celerity" />
 
   <remove-project name="Project-PenguinOS/packages_apps_Launcher3" />
-  <project path="packages/apps/Launcher3" name="aospa-slab/packages_apps_Launcher3" remote="fog" revision="celerity" />
+  <project path="packages/apps/Launcher3" name="penguinos-shadedark/packages_apps_Launcher3" remote="fog" revision="celerity" />
 
   <!-- NTFS -->
   <project path="external/ntfs-3g" name="LineageOS/android_external_ntfs-3g" remote="fog" revision="lineage-24.0" />
