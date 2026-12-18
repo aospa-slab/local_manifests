@@ -48,6 +48,7 @@
   <project path="hardware/interfaces" name="aospa-slab/android_hardware_interfaces" remote="fog" revision="calcite" />
   <remove-project name="AOSPA/android_system_memory_libion" />
   <project path="system/memory/libion" name="aospa-slab/android_system_memory_libion" remote="fog" revision="calcite" />
+  <remove-project name="platform/vendor/qcom-opensource/interfaces" />
   <project path="vendor/qcom/opensource/interfaces" name="aospa-slab/android_vendor_qcom_opensource_interfaces" remote="fog" revision="celerity" />
   <project path="frameworks/av" name="penguinos-shadedark/frameworks_av" remote="fog" revision="celerity" />
   <project path="frameworks/base" name="penguinos-shadedark/frameworks_base" remote="fog" revision="celerity" />
