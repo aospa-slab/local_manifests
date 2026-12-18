@@ -14,6 +14,7 @@
   <remove-project name="Project-PenguinOS/android_vendor_qcom-opensource_usb" />
   <remove-project name="Project-PenguinOS/android_build_release" />
   <remove-project name="Project-PenguinOS/android_frameworks_native" />
+  <remove-project name="Project-PenguinOS/frameworks_av" />
   <remove-project name="Project-PenguinOS/android_vendor_aospa" />
   <remove-project name="Project-PenguinOS/device_qcom_common" />
   <remove-project name="Project-PenguinOS/build_make" />
@@ -46,9 +47,9 @@
   <remove-project name="AOSPA/android_system_memory_libion" />
   <project path="system/memory/libion" name="aospa-slab/android_system_memory_libion" remote="fog" revision="calcite" />
   <remove-project name="platform/vendor/qcom-opensource/interfaces" />
-  <project path="vendor/qcom/opensource/interfaces" name="aospa-slab/android_vendor_qcom_opensource_interfaces" remote="fog" revision="celerity" />
   <project path="frameworks/base" name="clo-for-giulia/penguin_frameworks_base" remote="fog" revision="celerity" />
   <project path="frameworks/native" name="clo-for-giulia/penguin_frameworks_native" remote="fog" revision="celerity" />
+  <project path="frameworks/av" name="penguin-pipa/frameworks_av" remote="fog" revision="celerity" />
   <project path="packages/modules/Connectivity" name="aospa-slab/packages_modules_Connectivity" remote="fog" revision="calcite" />
   <project path="vendor/aospa" name="aospa-slab/android_vendor_aospa" remote="fog" revision="celerity">
     <linkfile src="build.sh" dest="rom-build.sh" />
