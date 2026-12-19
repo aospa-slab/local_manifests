@@ -48,7 +48,6 @@
   <project path="vendor/qcom/opensource/thermal-hal" name="AOSPA/android_hardware_qcom_thermal" remote="aospa" revision="vauxite-legacy" />
   <project path="device/qcom/sepolicy" name="aospa-slab/device_qcom_sepolicy" remote="fog" revision="calcite" />
   <project path="device/qcom/sepolicy_vndr" name="aospa-slab/android_device_qcom_sepolicy_vndr" remote="fog" revision="calcite-bengal" />
-  <project path="kernel/configs" name="aospa-slab/android_kernel_configs" remote="fog" revision="calcite" />
   <project path="system/bpf" name="aospa-pipa/android_system_bpf" remote="fog" revision="calcite" />
   <project path="hardware/interfaces" name="penguin-pipa/android_hardware_interfaces" remote="fog" revision="celerity" />
   <remove-project name="Project-PenguinOS/vendor_qcom_opensource_power" />
