@@ -57,7 +57,7 @@
   <project path="system/memory/libion" name="aospa-pipa/android_system_memory_libion" remote="fog" revision="calcite" />
   <project path="frameworks/av" name="penguin-pipa/frameworks_av" remote="fog" revision="celerity" />
   <project path="frameworks/base" name="penguin-pipa/frameworks_base" remote="fog" revision="celerity" />
-  <project path="frameworks/native" name="penguinos-shadedark/android_frameworks_native" remote="fog" revision="celerity" />
+  <project path="frameworks/native" name="clo-for-giulia/penguin_frameworks_native" remote="fog" revision="celerity" />
   <remove-project name="Project-PenguinOS/system_core" />
   <project path="system/core" name="penguin-pipa/system_core" remote="fog" revision="celerity" />
   <project path="packages/modules/Connectivity" name="aospa-slab/packages_modules_Connectivity" remote="fog" revision="calcite" />
@@ -74,11 +74,9 @@
         <project path="vendor/gms" name="SourceLab081/android_vendor_gms" remote="fog" revision="celerity" />
   <remove-project name="Project-PenguinOS/frameworks_opt_telephony" />
   <project path="frameworks/opt/telephony" name="clo-for-giulia/aospa_frameworks_opt_telephony" remote="fog" revision="calcite" />
-  <remove-project name="Project-PenguinOS/penguin_packages_apps_PenguinSystemUI" />
-  <project path="packages/apps/PenguinSystemUI" name="penguinos-shadedark/penguin_packages_apps_PenguinSystemUI" remote="fog" revision="celerity" />  
   
   <remove-project name="Project-PenguinOS/packages_apps_Settings" />
-  <project path="packages/apps/Settings" name="penguinos-shadedark/packages_apps_Settings" remote="fog" revision="celerity" />
+  <project path="packages/apps/Settings" name="clo-for-giulia/penguin_packages_apps_Settings" remote="fog" revision="celerity" />
 
   <remove-project name="Project-PenguinOS/packages_apps_Launcher3" />
   <project path="packages/apps/Launcher3" name="penguinos-shadedark/packages_apps_Launcher3" remote="fog" revision="celerity" />
