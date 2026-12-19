@@ -48,19 +48,19 @@
   <project path="vendor/qcom/opensource/thermal-hal" name="AOSPA/android_hardware_qcom_thermal" remote="aospa" revision="vauxite-legacy" />
   <project path="device/qcom/sepolicy" name="aospa-slab/device_qcom_sepolicy" remote="fog" revision="calcite" />
   <project path="device/qcom/sepolicy_vndr" name="aospa-slab/android_device_qcom_sepolicy_vndr" remote="fog" revision="calcite-bengal" />
-  <project path="system/bpf" name="aospa-slab/android_system_bpf" remote="fog" revision="calcite" />
+  <project path="system/bpf" name="aospa-pipa/android_system_bpf" remote="fog" revision="calcite" />
   <project path="hardware/interfaces" name="penguin-pipa/android_hardware_interfaces" remote="fog" revision="celerity" />
   <remove-project name="Project-PenguinOS/vendor_qcom_opensource_power" />
   <project path="vendor/qcom/opensource/power" name="aospa-pipa/android_vendor_qcom-opensource_power" remote="fog" revision="calcite" />
   <remove-project name="AOSPA/android_system_memory_libion" />
-  <project path="system/memory/libion" name="aospa-slab/android_system_memory_libion" remote="fog" revision="calcite" />
+  <project path="system/memory/libion" name="aospa-pipa/android_system_memory_libion" remote="fog" revision="calcite" />
   <project path="frameworks/av" name="penguin-pipa/frameworks_av" remote="fog" revision="celerity" />
   <project path="frameworks/base" name="penguin-pipa/frameworks_base" remote="fog" revision="celerity" />
   <project path="frameworks/native" name="penguinos-shadedark/android_frameworks_native" remote="fog" revision="celerity" />
   <remove-project name="Project-PenguinOS/system_core" />
   <project path="system/core" name="penguin-pipa/system_core" remote="fog" revision="celerity" />
   <project path="packages/modules/Connectivity" name="aospa-slab/packages_modules_Connectivity" remote="fog" revision="calcite" />
-  <project path="vendor/aospa" name="aospa-slab/android_vendor_aospa" remote="fog" revision="celerity">
+  <project path="vendor/aospa" name="aospa-slab/android_vendor_aospa" remote="fog" revision="pipa-port">
     <linkfile src="build.sh" dest="rom-build.sh" />
   </project>
   <project path="vendor/qcom/opensource/usb" name="aospa-pipa/android_vendor_qcom-opensource_usb" remote="fog" revision="calcite" />
