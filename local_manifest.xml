@@ -23,6 +23,11 @@
   <remove-project name="Project-PenguinOS/frameworks_base" />
   <remove-project name="Project-PenguinOS/hardware_interfaces" />
   <remove-project name="Project-PenguinOS/packages_modules_Connectivity" />
+  <project path="kernel/configs" name="aospa-pipa/android_kernel_configs" remote="fog" revision="calcite" />
+  <remove-project name="AOSPA/android_kernel_build" />
+  <project path="device/qcom/kernelscripts" name="aospa-pipa/android_kernel_build" remote="fog" revision="calcite">
+    <linkfile dest="vendor/qcom/build/tasks/kernel_definitions.mk" src="kernel_definitions.mk" />
+  </project>
   <project path="build/make" name="aospa-slab/build_make" remote="fog" revision="calcite">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
@@ -32,7 +37,7 @@
     <linkfile src="tools" dest="build/tools" />
   </project>
   <project path="build/release" name="aospa-slab/android_build_release" remote="fog" revision="celerity" />
-  <project path="device/qcom/common" name="aospa-slab/android_device_qcom_common" remote="fog" revision="pipa-port">
+  <project path="device/qcom/common" name="penguin-pipa/device_qcom_common" remote="fog" revision="celerity">
     <linkfile dest="vendor/qcom/build/tasks/generate_extra_images.mk" src="generate_extra_images.mk" />
   </project>
   <project path="build/soong" name="aospa-slab/build_soong" remote="fog" revision="calcite">
@@ -44,18 +49,20 @@
   <project path="device/qcom/sepolicy" name="aospa-slab/device_qcom_sepolicy" remote="fog" revision="calcite" />
   <project path="device/qcom/sepolicy_vndr" name="aospa-slab/android_device_qcom_sepolicy_vndr" remote="fog" revision="calcite-bengal" />
   <project path="kernel/configs" name="aospa-slab/android_kernel_configs" remote="fog" revision="calcite" />
-  <project path="system/bpf" name="aospa-slab/android_system_bpf" remote="fog" revision="calcite" />
-  <project path="hardware/interfaces" name="aospa-slab/android_hardware_interfaces" remote="fog" revision="calcite" />
+  <project path="system/bpf" name="aospa-pipa/android_system_bpf" remote="fog" revision="calcite" />
+  <project path="hardware/interfaces" name="penguin-pipa/android_hardware_interfaces" remote="fog" revision="celerity" />
   <remove-project name="AOSPA/android_system_memory_libion" />
-  <project path="system/memory/libion" name="aospa-slab/android_system_memory_libion" remote="fog" revision="calcite" />
+  <project path="system/memory/libion" name="aospa-pipa/android_system_memory_libion" remote="fog" revision="calcite" />
   <project path="frameworks/av" name="penguinos-shadedark/frameworks_av" remote="fog" revision="celerity" />
   <project path="frameworks/base" name="penguinos-shadedark/frameworks_base" remote="fog" revision="celerity" />
   <project path="frameworks/native" name="penguinos-shadedark/android_frameworks_native" remote="fog" revision="celerity" />
+  <remove-project name="Project-PenguinOS/system_core" />
+  <project path="system/core" name="penguin-pipa/system_core" remote="fog" revision="celerity" />
   <project path="packages/modules/Connectivity" name="aospa-slab/packages_modules_Connectivity" remote="fog" revision="calcite" />
-  <project path="vendor/aospa" name="aospa-slab/android_vendor_aospa" remote="fog" revision="celerity">
+  <project path="vendor/aospa" name="aospa-slab/android_vendor_aospa" remote="fog" revision="pipa-port">
     <linkfile src="build.sh" dest="rom-build.sh" />
   </project>
-  <project path="vendor/qcom/opensource/usb" name="aospa-slab/android_vendor_qcom-opensource_usb" remote="fog" revision="calcite" />
+  <project path="vendor/qcom/opensource/usb" name="aospa-pipa/android_vendor_qcom-opensource_usb" remote="fog" revision="calcite" />
   <remove-project name="Project-PenguinOS/android_vendor_google_pixel" />
   <project path="vendor/google/pixel"
            name="aospa-slab/android_vendor_google_pixel"
