@@ -24,10 +24,6 @@
   <remove-project name="Project-PenguinOS/hardware_interfaces" />
   <remove-project name="Project-PenguinOS/packages_modules_Connectivity" />
   <project path="kernel/configs" name="aospa-pipa/android_kernel_configs" remote="fog" revision="calcite" />
-  <remove-project name="AOSPA/android_kernel_build" />
-  <project path="device/qcom/kernelscripts" name="aospa-pipa/android_kernel_build" remote="fog" revision="calcite">
-    <linkfile dest="vendor/qcom/build/tasks/kernel_definitions.mk" src="kernel_definitions.mk" />
-  </project>
   <project path="build/make" name="aospa-slab/build_make" remote="fog" revision="calcite">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
