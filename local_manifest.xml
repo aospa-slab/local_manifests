@@ -51,8 +51,6 @@
   <project path="frameworks/av" name="penguinos-shadedark/frameworks_av" remote="fog" revision="celerity" />
   <project path="frameworks/base" name="penguinos-shadedark/frameworks_base" remote="fog" revision="celerity" />
   <project path="frameworks/native" name="penguinos-shadedark/android_frameworks_native" remote="fog" revision="celerity" />
-  <remove-project name="Project-PenguinOS/system_core" />
-  <project path="system/core" name="penguin-pipa/system_core" remote="fog" revision="celerity" />
   <project path="packages/modules/Connectivity" name="aospa-slab/packages_modules_Connectivity" remote="fog" revision="calcite" />
   <project path="vendor/aospa" name="aospa-slab/android_vendor_aospa" remote="fog" revision="pipa-port">
     <linkfile src="build.sh" dest="rom-build.sh" />
