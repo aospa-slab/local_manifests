@@ -52,7 +52,7 @@
   <project path="frameworks/base" name="penguinos-shadedark/frameworks_base" remote="fog" revision="celerity" />
   <project path="frameworks/native" name="penguinos-shadedark/android_frameworks_native" remote="fog" revision="celerity" />
   <project path="packages/modules/Connectivity" name="aospa-slab/packages_modules_Connectivity" remote="fog" revision="calcite" />
-  <project path="vendor/aospa" name="aospa-slab/android_vendor_aospa" remote="fog" revision="pipa-port">
+  <project path="vendor/aospa" name="aospa-slab/android_vendor_aospa" remote="fog" revision="pengu">
     <linkfile src="build.sh" dest="rom-build.sh" />
   </project>
   <project path="vendor/qcom/opensource/usb" name="aospa-pipa/android_vendor_qcom-opensource_usb" remote="fog" revision="calcite" />
