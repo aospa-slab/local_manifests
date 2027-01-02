@@ -61,8 +61,6 @@
            name="aospa-slab/android_vendor_google_pixel"
            remote="fog"
            revision="calcite"  />
-  <remove-project name="PenguinOS/android_vendor_gms" />
-        <project path="vendor/gms" name="SourceLab081/android_vendor_gms" remote="fog" revision="celerity" />
   <remove-project name="Project-PenguinOS/frameworks_opt_telephony" />
   <project path="frameworks/opt/telephony" name="clo-for-giulia/aospa_frameworks_opt_telephony" remote="fog" revision="calcite" />
   <remove-project name="Project-PenguinOS/penguin_packages_apps_PenguinSystemUI" />
