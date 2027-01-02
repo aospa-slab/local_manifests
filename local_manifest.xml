@@ -72,6 +72,9 @@
   <remove-project name="Project-PenguinOS/packages_apps_Launcher3" />
   <project path="packages/apps/Launcher3" name="penguinos-shadedark/packages_apps_Launcher3" remote="fog" revision="celerity" />
 
+  <remove-project name="Project-PenguinOS/packages_apps_ThemePicker" />
+  <project path="packages/apps/ThemePicker" name="clo-for-giulia/penguin_packages_apps_ThemePicker" remote="fog" revision="celerity" />
+  
   <!-- NTFS -->
   <project path="external/ntfs-3g" name="LineageOS/android_external_ntfs-3g" remote="fog" revision="lineage-24.0" />
 
